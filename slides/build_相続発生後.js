@@ -12,7 +12,7 @@ const { applyTheme } = require("/mnt/skills/public/pptx/scripts/apply_theme.js")
 const MEDIA = path.join(__dirname, "media");
 const OUT = process.argv[2] || "deck.pptx";
 const MINCHO = "Hiragino Mincho ProN";
-const GOTHIC = "Hiragino Kaku Gothic ProN";
+const GOTHIC = MINCHO; // 角ゴが表示できない環境があるため、本文も明朝に統一
 
 const THEME = {
   name: "Sumi and Shu",
